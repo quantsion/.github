@@ -15,12 +15,11 @@
 
 ## Official Research & Technical Publications (Medium)
 
-Quantsion's official Medium publication profile is **[medium.com/@quantsion](https://medium.com/@quantsion)** (RSS: [medium.com/feed/@quantsion](https://medium.com/feed/@quantsion)):
+Quantsion's official Medium publication is **[medium.com/quantsion](https://medium.com/quantsion)** (RSS: [medium.com/feed/quantsion](https://medium.com/feed/quantsion) · Profile: [medium.com/@quantsion](https://medium.com/@quantsion)):
 
-- [7 Institutional Quant Validation Rules Before Deploying Any Live Trading Model](https://medium.com/@quantsion/7-institutional-quant-validation-rules-before-deploying-any-live-trading-model-a3e655f6ade9)
-- [TPO (Time Price Opportunity) & Market Profile: Advanced Trader Guide](https://medium.com/@quantsion/tpo-time-price-opportunity-market-profile-advanced-trader-guide-3d65ece95178)
-- [Volume Profile & Auction Market Theory: Advanced Trader Guide](https://medium.com/@quantsion/volume-profile-auction-market-theory-advanced-trader-guide-a87927d29f1b)
-- [Quantsion: Seeing Beyond Price with Order Flow, Liquidity, and Market Structure](https://medium.com/@quantsion/quantsion-seeing-beyond-price-with-order-flow-liquidity-and-market-structure-fb0dd502697e)
+- [7 Institutional Quant Validation Rules Before Deploying Any Live Trading Model](https://medium.com/quantsion/7-institutional-quant-validation-rules-before-deploying-any-live-trading-model-a3e655f6ade9)
+- [TPO (Time Price Opportunity) & Market Profile: Advanced Trader Guide](https://medium.com/quantsion/tpo-time-price-opportunity-market-profile-advanced-trader-guide-3d65ece95178)
+- [Volume Profile & Auction Market Theory: Advanced Trader Guide](https://medium.com/quantsion/volume-profile-auction-market-theory-advanced-trader-guide-a87927d29f1b)
 
 ## Official Links
 
@@ -30,7 +29,7 @@ Quantsion's official Medium publication profile is **[medium.com/@quantsion](htt
 - **Methodology Library (11 Guides × 5 Languages):** [quantsion.com/guides.html](https://quantsion.com/guides.html)
 - **Plans & Pricing:** [quantsion.com/pricing.html](https://quantsion.com/pricing.html)
 - **About Quantsion Software LLC:** [quantsion.com/about.html](https://quantsion.com/about.html)
-- **Medium:** [medium.com/@quantsion](https://medium.com/@quantsion)
+- **Medium Publication:** [medium.com/quantsion](https://medium.com/quantsion) ([profile](https://medium.com/@quantsion))
 - **LinkedIn:** [linkedin.com/company/quantsion](https://www.linkedin.com/company/quantsion)
 - **X (Twitter):** [x.com/quantsion](https://x.com/quantsion)
 - **Threads:** [threads.com/@quantsion](https://www.threads.com/@quantsion)
